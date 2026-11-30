@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { motion, useReducedMotion } from 'framer-motion'
 import { ArrowDown, Play } from 'lucide-react'
 import { motionTiming, premiumEase } from '../motion/presets'
+import GroupCompanies from './GroupCompanies'
 
 export default function Hero() {
   const reduceMotion = useReducedMotion()
@@ -103,7 +104,10 @@ export default function Hero() {
                 <ArrowDown size={16} />
               </a>
             </div>
-            <p className="hero__group-note">Macaw Post Production &amp; Spice Studio are part of the Seven Films Group.</p>
+            <div className="hero__group-mobile">
+              <GroupCompanies compact />
+              <p className="hero__sidecard-caption">A Seven Films Group Company.</p>
+            </div>
           </motion.div>
         </div>
 
@@ -117,12 +121,8 @@ export default function Hero() {
             <span>SF / Group</span>
             <span>Production network</span>
           </div>
-          <div className="hero__sidecard-studios">
-            <strong>Macaw<br />Post Production</strong>
-            <span className="hero__sidecard-divider" aria-hidden="true" />
-            <strong>Spice Studio</strong>
-          </div>
-          <p className="hero__sidecard-caption">Part of the Seven Films Group.</p>
+          <GroupCompanies compact />
+          <p className="hero__sidecard-caption">A Seven Films Group Company.</p>
         </motion.aside>
       </div>
 

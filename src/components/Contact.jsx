@@ -5,6 +5,7 @@ import { contact, siteConfig } from '../data/siteData'
 import BrandLockup from './BrandLockup'
 import Reveal from './Reveal'
 import { premiumEase } from '../motion/presets'
+import GroupCompanies from './GroupCompanies'
 
 const socialChannels = [
   { Icon: FaFacebookF, label: 'Facebook' },
@@ -122,6 +123,14 @@ export default function Contact() {
             ))}
           </div>
         </Reveal>
+
+        <section className="contact__group" aria-label="Seven Films Group companies">
+          <Reveal className="contact__group-heading">
+            <div><span className="contact__eyebrow">The Seven Films group</span><h3>Our group companies.</h3></div>
+            <p>Discover the companies <ArrowUpRight size={16} aria-hidden="true" /></p>
+          </Reveal>
+          <Reveal delay={0.08}><GroupCompanies /></Reveal>
+        </section>
 
         <div className="contact__bottom">
           <div>

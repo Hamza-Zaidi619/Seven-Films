@@ -66,6 +66,11 @@ export const brandLogos = [
   { src: '/assets/brand-nbp.png', alt: 'National Bank of Pakistan' },
 ]
 
+export const groupCompanies = [
+  { id: 'macaw', name: 'Macaw', detail: 'Post Production', src: '/assets/group-macaw.jpeg', width: 1080, height: 1080, url: 'https://macawpostproduction.com/', domain: 'macawpostproduction.com' },
+  { id: 'spice', name: 'Spice Studio', detail: 'Studio', src: '/assets/group-spice-studio.png', width: 800, height: 800, url: 'https://spicestudio.tv/', domain: 'spicestudio.tv' },
+]
+
 export const partnerLogos = [
   { src: '/assets/partner-macaw.png', alt: 'Macaw Post Production', url: 'https://macawpostproduction.com/' },
   { src: '/assets/partner-02.png', alt: 'OEC6 Middle East' },
