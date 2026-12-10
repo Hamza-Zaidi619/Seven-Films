@@ -10,8 +10,8 @@ import GroupCompanies from './GroupCompanies'
 const socialChannels = [
   { Icon: FaFacebookF, label: 'Facebook' },
   { Icon: FaInstagram, label: 'Instagram' },
-  { Icon: FaLinkedinIn, label: 'LinkedIn' },
-  { Icon: FaVimeoV, label: 'Vimeo' },
+  { Icon: FaLinkedinIn, label: 'LinkedIn', url: 'https://www.linkedin.com/company/sevenfilm/' },
+  { Icon: FaVimeoV, label: 'Vimeo', url: 'https://vimeo.com/sevenfilm?fl=pp&fe=shin' },
 ]
 
 const details = [
@@ -114,13 +114,15 @@ export default function Contact() {
             <span>Connect / Social</span>
             <p>Facebook, Instagram, LinkedIn and Vimeo.</p>
           </div>
-          <div className="contact__social-icons" aria-label="Social platforms shown in the Seven Films company profile">
-            {socialChannels.map(({ Icon, label }) => (
-              <span className="contact__social-icon" key={label} title={`${label} company URL to be connected`}>
-                <Icon aria-hidden="true" />
-                <small>{label}</small>
-              </span>
-            ))}
+          <div className="contact__social-icons" aria-label="Seven Films social platforms">
+            {socialChannels.map(({ Icon, label, url }) => {
+              const contents = <><Icon aria-hidden="true" /><small>{label}</small></>
+              return url ? (
+                <a className="contact__social-icon" key={label} href={url} target="_blank" rel="noopener noreferrer" aria-label={`${label} (opens in a new tab)`}>{contents}</a>
+              ) : (
+                <span className="contact__social-icon" key={label} title={`${label} company URL to be connected`}>{contents}</span>
+              )
+            })}
           </div>
         </Reveal>
 
